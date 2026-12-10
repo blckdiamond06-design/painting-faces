@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Maya Ross's artistic process in portraiture.">
+    <title>Maya Ross — Painting Faces</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Monsieur+La+Doulaise&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="opening">
+      <header class="hero" id="hero">
+        <div class="hero__swirls" aria-hidden="true">
+          <img src="assets/Title-Page-swirls.png" alt="">
+        </div>
+
+        <div class="hero__title-block">
+          <h1 class="hero__title">Painting Faces</h1>
+          <p class="hero__subtitle">My artistic process in portraiture</p>
+        </div>
+      </header>
+
+      <main>
+        <section class="materials" id="materials" aria-labelledby="materials-description">
+          <div class="materials__content">
+            <div class="materials__layout">
+              <figure class="materials__cluster">
+                <img src="assets/Materials-Cluster-2.png" alt="">
+              </figure>
+
+              <div id="materials-description" class="visually-hidden">
+                <p>For my particular portraiture style, pigment payoff, while having a thick texture is important, but with time constraint, thick body acrylic is my best option. Along with this to re-create blocked out shapes, flat headed brushes make moving paint easier. Liquitex is my favorite affordable brand for large scale projects that use more paint.</p>
+                <p>Raw umber is my underpainting layer</p>
+                <p>My favorite brushes have soft but dense bristles for acrylic</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="bones" id="bones" aria-labelledby="bones-heading">
+          <div class="bones__content">
+            <div class="bones__copy">
+              <h2 class="bones__heading" id="bones-heading">The Bones</h2>
+              <p class="bones__body">My sketch lays my foundation, and underpainting allows for the warm brown tones to shine through into the final image</p>
+            </div>
+
+            <figure class="bones__image bones__image--left">
+              <img src="assets/Bones-Image-Left.png" alt="Abstract underpainting study of swirling brown and red paint.">
+            </figure>
+
+            <figure class="bones__image bones__image--right">
+              <img src="assets/Bones-Image-Right.png" alt="Abstract underpainting study of swirling warm brown and orange paint with lines on top.">
+            </figure>
+          </div>
+        </section>
+
+        <section class="timelapse" id="timelapse" aria-labelledby="timelapse-heading">
+          <div class="timelapse__content">
+            <h2 class="timelapse__heading" id="timelapse-heading">Timelapse</h2>
+
+            <div class="timelapse__media">
+              <video controls muted playsinline preload="metadata" aria-label="Timelapse of the portrait being painted">
+                <source src="assets/timelapse.mp4" type="video/mp4">
+              </video>
+              <p class="visually-hidden">A timelapse of the portrait being painted.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="hotspots" id="hotspots" aria-labelledby="hotspots-heading">
+          <div class="hotspots__content">
+            <h2 class="hotspots__heading visually-hidden" id="hotspots-heading">Hot Spot Page</h2>
+            <p class="hotspots__prompt">Use hotspots to look closer</p>
+
+            <div class="hotspots__portrait">
+              <div class="hotspots__image">
+                <img src="assets/Hot-Spot-Portrait.png" alt="A painted portrait of a woman with long dark hair, holding a rabbit to her chest, in warm orange and brown tones.">
+
+                <button class="hotspots__plus hotspots__plus--eye" type="button" aria-label="Zoom in on the eye" aria-expanded="false" aria-controls="hotspot-eye">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 5V19M5 12H19" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                  </svg>
+                </button>
+
+                <button class="hotspots__plus hotspots__plus--rabbit" type="button" aria-label="Zoom in on the rabbit" aria-expanded="false" aria-controls="hotspot-rabbit">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 5V19M5 12H19" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <figure class="hotspots__zoom hotspots__zoom--eye" id="hotspot-eye" hidden>
+              <button class="hotspots__close" type="button" aria-label="Close zoomed image">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M6 6L18 18M18 6L6 18" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                </svg>
+              </button>
+              <img src="assets/Zoom-Eye.png" alt="Close-up detail of the portrait: a pale face with a dark, almond-shaped eye.">
+            </figure>
+
+            <figure class="hotspots__zoom hotspots__zoom--rabbit" id="hotspot-rabbit" hidden>
+              <button class="hotspots__close" type="button" aria-label="Close zoomed image">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M6 6L18 18M18 6L6 18" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                </svg>
+              </button>
+              <img src="assets/Zoom-Rabbit.png" alt="Close-up detail of a brown rabbit from the portrait, with visible brushwork.">
+            </figure>
+          </div>
+        </section>
+
+        <section class="details" id="details" aria-labelledby="details-heading">
+          <div class="details__content">
+            <h2 class="details__heading" id="details-heading">The Details</h2>
+
+            <p class="details__body">Bringing the painting together, details are what make the artwork come alive.</p>
+
+            <figure class="details__cluster">
+              <img src="assets/Materials-Cluster-3.png" alt="Three detail close-ups of the portrait: the face with long dark hair, dark hair painted with swirling brown highlights, and the brown rabbit against pale skin.">
+            </figure>
+          </div>
+        </section>
+
+        <section class="final" id="final" aria-labelledby="final-heading">
+          <div class="final__content">
+            <h2 class="final__heading" id="final-heading">The Final</h2>
+
+            <figure class="final__portrait">
+              <img src="assets/Final-Portrait.png" alt="A painted portrait of a woman with long dark hair, holding a rabbit to her chest, in warm orange and brown tones.">
+            </figure>
+          </div>
+        </section>
+
+        <footer class="fin" aria-labelledby="fin-heading">
+          <div class="fin__content">
+            <h2 class="fin__heading" id="fin-heading">Fin</h2>
+
+            <p class="fin__thanks">Thank you!</p>
+            <p class="fin__info">For more access my socials and contact info!</p>
+
+            <p class="fin__links">
+              <a href="https://www.instagram.com/mayarossartwork" target="_blank" rel="noopener noreferrer">@mayarossartwork</a>
+              <a href="mailto:maya.m.ross@ucdenver.edu">maya.m.ross@ucdenver.edu</a>
+            </p>
+          </div>
+        </footer>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
